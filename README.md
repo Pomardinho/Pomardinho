@@ -1,58 +1,51 @@
 # Hey, Pomardinho here! 👋
-## 👤 A little about myself
-I'm a backend developer with some frontend skills.
+## 👨‍💻 A little about myself
+- 💻 Backend developer with an interest in full stack development.
+- 🚀 I started programming by creating Discord bots and experimenting with Unity.
+- 🌱 Always learning and improving my skills through personal and collaborative projects.
+- 🧩 I enjoy solving problems, automating workflows and building tools that make everyday tasks easier.
 
-I began my journey as a teenager creating small Discord bots and Unity projects. My passion deepened as I grew older, leading me to pursue a four-year vocational training program.
+## 🛠️ Tech stack
+[![#](https://img.shields.io/badge/%20-0d1117?style=flat-square&logo=html5&logoColor=E34F26&label=)](#)
+[![#](https://img.shields.io/badge/%20-0d1117?style=flat-square&logo=css&logoColor=663399&label=)](#)
+[![#](https://img.shields.io/badge/%20-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E&label=)](#)
+[![#](https://img.shields.io/badge/%20-0d1117?style=flat-square&logo=typescript&logoColor=3178C6&label=)](#)
+[![#](https://img.shields.io/badge/%20-0d1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4&label=)](#)
+[![#](https://img.shields.io/badge/%20-0d1117?style=flat-square&logo=react&logoColor=61DAFB&label=)](#)
+[![#](https://img.shields.io/badge/%20-0d1117?style=flat-square&logo=expo&logoColor=F0F0F0&label=)](#)
+[![#](https://img.shields.io/badge/%20-0d1117?style=flat-square&logo=vite&logoColor=9135FF&label=)](#)
 
-Currently, I have one year of work experience and have been involved in two medium-sized projects that I'm really proud of.
+[![#](https://img.shields.io/badge/%20-0d1117?style=flat-square&logo=node.js&logoColor=5FA04E&label=)](#)
+[![#](https://img.shields.io/badge/%20-0d1117?style=flat-square&logo=openjdk&logoColor=FFFFFF&label=)](#)
+[![#](https://img.shields.io/badge/%20-0d1117?style=flat-square&logo=hibernate&logoColor=59666C&label=)](#)
+[![#](https://img.shields.io/badge/%20-0d1117?style=flat-square&logo=springboot&logoColor=6DB33F&label=)](#)
+[![#](https://img.shields.io/badge/%20-0d1117?style=flat-square&logo=mysql&logoColor=4479A1&label=)](#)
+[![#](https://img.shields.io/badge/%20-0d1117?style=flat-square&logo=postgresql&logoColor=4169E1&label=)](#)
+[![#](https://img.shields.io/badge/%20-0d1117?style=flat-square&logo=supabase&logoColor=3FCF8E&label=)](#)
+[![#](https://img.shields.io/badge/%20-0d1117?style=flat-square&logo=git&logoColor=F03C2E&label=)](#)
 
-## 🛠 Skills
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-F16524?style=for-the-badge&logo=html5&logoColor=white&labelColor=0A0A0A)
-![CSS3](https://img.shields.io/badge/CSS3-2465F1?style=for-the-badge&logo=css3&logoColor=white&labelColor=0A0A0A)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7E018?style=for-the-badge&logo=javascript&logoColor=white&labelColor=0A0A0A)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white&labelColor=0A0A0A)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-6F2CF4?style=for-the-badge&logo=bootstrap&logoColor=white&labelColor=0A0A0A)
-![React](https://img.shields.io/badge/React-149ECA?style=for-the-badge&logo=react&logoColor=white&labelColor=0A0A0A)
-![Vite](https://img.shields.io/badge/Vite-747BFF?style=for-the-badge&logo=vite&logoColor=white&labelColor=0A0A0A)
-![Axios](https://img.shields.io/badge/Axios-671DDF?style=for-the-badge&logo=axios&logoColor=white&labelColor=0A0A0A)
-![Static Badge](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=node.js&logoColor=white&labelColor=0A0A0A)
+[![#](https://img.shields.io/badge/%20-0d1117?style=flat-square&logo=github&logoColor=FFFFFF&label=)](#)
+[![#](https://img.shields.io/badge/%20-0d1117?style=flat-square&logo=gitlab&logoColor=FC6D26&label=)](#)
+[![#](https://img.shields.io/badge/%20-0d1117?style=flat-square&logo=figma&logoColor=874FFF&label=)](#)
+[![#](https://img.shields.io/badge/%20-0d1117?style=flat-square&logo=postman&logoColor=FF6C37&label=)](#)
 
-### Backend
-![Java](https://img.shields.io/badge/Java-5283A2?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=0A0A0A)
-![Hibernate](https://img.shields.io/badge/Hibernate-BDAF7A?style=for-the-badge&logo=hibernate&logoColor=white&labelColor=0A0A0A)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=0A0A0A)
-![Spring](https://img.shields.io/badge/Spring-72B545?style=for-the-badge&logo=spring&logoColor=white&labelColor=0A0A0A)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-72B545?style=for-the-badge&logo=springboot&logoColor=white&labelColor=0A0A0A)
-![Spring Security](https://img.shields.io/badge/Spring%20Security-72B545?style=for-the-badge&logo=springsecurity&logoColor=white&labelColor=0A0A0A)
-![MySQL](https://img.shields.io/badge/MySQL-08668F?style=for-the-badge&logo=mysql&logoColor=white&labelColor=0A0A0A)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-366594?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=0A0A0A)
-![MongoDB](https://img.shields.io/badge/MongoDB-17AD55?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=0A0A0A)
+## 🚧 Projects
+| Project	| Description |
+| :--- | :--- |
+| [Slash](https://github.com/Pomardinho/slash)	| A multifunctional Discord bot and dashboard. |
+| [Gateway](https://github.com/Pomardinho/Gateway) | A 2D platformer game built with Unity. |
+| [Borsa Copèrnic](https://gitlab.com/abp_proyect_copernicjobs/copernicjobs) | Collaborative project. |
+| [TopTrail](https://gitlab.com/grupo1920138/toptrail) | Collaborative project. |
+| [WordBusters](https://github.com/Pomardinho/wordbusters) | Collaborative project. |
+| [Scramblz](https://github.com/Pomardinho/scramblz) | Collaborative project. |
 
-### Others
-![Git](https://img.shields.io/badge/Git-F05639?style=for-the-badge&logo=git&logoColor=white&labelColor=0A0A0A)
-![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0A0A)
-![GitLab](https://img.shields.io/badge/GitLab-E34930?style=for-the-badge&logo=gitlab&logoColor=white&labelColor=0A0A0A)
-![Unity](https://img.shields.io/badge/Unity-222C37?style=for-the-badge&logo=unity&logoColor=white&labelColor=0A0A0A)
-![C#](https://img.shields.io/badge/CSharp-853688?style=for-the-badge&logo=csharp&logoColor=white&labelColor=0A0A0A)
-![Jira](https://img.shields.io/badge/Jira-2D88FF?style=for-the-badge&logo=jira&logoColor=white&labelColor=0A0A0A)
-![Trello](https://img.shields.io/badge/Trello-2D88FF?style=for-the-badge&logo=trello&logoColor=white&labelColor=0A0A0A)
-![Figma](https://img.shields.io/badge/Figma-5551FF?style=for-the-badge&logo=figma&logoColor=white&labelColor=0A0A0A)
-![Docker](https://img.shields.io/badge/Docker-1D63ED?style=for-the-badge&logo=docker&logoColor=white&labelColor=0A0A0A)
-![Amazon AWS](https://img.shields.io/badge/Amazon%20AWS-2C3644?style=for-the-badge&logo=amazonaws&logoColor=white&labelColor=0A0A0A)
-
+<!--
 ## 🔗 Find me here
 ![Static Badge](https://img.shields.io/badge/My%20portfolio-FF6265?style=for-the-badge&logo=kofi&logoColor=white&labelColor=0A0A0A)
 [![LinkedIn](https://img.shields.io/badge/Jan%20Pomar%20Serra-1469C7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0A0A)](https://www.linkedin.com/in/jan-pomar-serra/)
 ![Discord](https://img.shields.io/badge/%40pomardinho-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0A0A0A)
 [![Instagram](https://img.shields.io/badge/%40janpose_04-FF08AB?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0A0A0A)](https://www.instagram.com/janpose_04/)
 [![X](https://img.shields.io/badge/%40Pomardinho-080808?style=for-the-badge&logo=x&logoColor=white&labelColor=0A0A0A)](https://twitter.com/Pomardinho)
-
-## 💻 Projects
-- [Borsa Copèrnic](https://gitlab.com/abp_proyect_copernicjobs/copernicjobs)
-- [TopTrail](https://gitlab.com/grupo1920138/toptrail)
-- [Gateway](https://github.com/Pomardinho/Gateway)
-- [WordBusters](https://github.com/Pomardinho/wordbusters)
 
 ## 📈 Statistics
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Pomardinho&show_icons=true&rank_icon=github&theme=tokyonight)
