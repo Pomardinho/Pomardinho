@@ -32,12 +32,8 @@
 ## 🚧 Projects
 | Project	| Description |
 | :--- | :--- |
-| [Slash](https://github.com/Pomardinho/slash)	| A multifunctional Discord bot and dashboard. |
 | [Gateway](https://github.com/Pomardinho/Gateway) | A 2D platformer game built with Unity. |
-| [Borsa Copèrnic](https://gitlab.com/abp_proyect_copernicjobs/copernicjobs) | Collaborative project. |
-| [TopTrail](https://gitlab.com/grupo1920138/toptrail) | Collaborative project. |
-| [WordBusters](https://github.com/Pomardinho/wordbusters) | Collaborative project. |
-| [Scramblz](https://github.com/Pomardinho/scramblz) | Collaborative project. |
+| [Scramblz](https://github.com/Pomardinho/scramblz) | Curated and minimalist speedcubing tool. |
 
 <!--
 ## 🔗 Find me here
